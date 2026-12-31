@@ -1,0 +1,17 @@
+{
+ "name": "rob4_oe_vla",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4114,
+ "chance": 0.8008,
+ "first10_loss": 0.50418,
+ "last10_loss": 0.08466,
+ "gpu_h": 0.06,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 13:42",
+ "notes": "OE-VLA (Zhao et al. 2025): one policy for open-ended multimodal instructions. Workshop: the instruction is the task number or a goal image, the test uses each for half of the samples; open loop, normalised actions; with the images of other frames 0.9590 (information); 9.7 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
